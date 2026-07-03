@@ -24,7 +24,7 @@ export default function Contact() {
         </div>
 
         <a href="/Monu_Dhakad_Resume.pdf" download className="btn btn-primary contact-cta">
-          Download résumé (PDF) →
+          Download Resume (PDF) →
         </a>
       </div>
     </section>
